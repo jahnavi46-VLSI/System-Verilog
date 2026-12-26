@@ -4,7 +4,7 @@ module tb();
   logic sel;
   logic y;
 
-  MUX MUX(
+  MUX_2X1 MUX(
     .A(A),
     .B(B),
     .sel(sel),
