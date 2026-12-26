@@ -1,4 +1,4 @@
-module 2X1_MUX(
+module MUX_2X1(
     input logic A,
     input logic B,
     input logic sel,
