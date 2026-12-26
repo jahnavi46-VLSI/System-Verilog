@@ -12,3 +12,4 @@ module 2X1_MUX(
         y = B;
     end
   end
+endmodule
